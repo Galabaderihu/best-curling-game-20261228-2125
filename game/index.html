@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammer &amp; House — a curling duel in 4 ends</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1622;color:#eaf4ff;font-family:Georgia,'Times New Roman',serif}
+  #wrap{display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px}
+  canvas{width:min(1280px,98vw);height:auto;border:2px solid #2b4a63;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.55);background:#dceef7}
+  #hint{font-size:15px;color:#b9d2e6;text-align:center;max-width:1200px}
+  b{color:#ffd98a}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="ice" width="1280" height="720"></canvas>
+  <div id="hint"><b>Mouse</b> aim &nbsp;·&nbsp; <b>hold Space / mouse</b> charge weight, release to deliver &nbsp;·&nbsp;
+  <b>Q / E</b> curl left / right &nbsp;·&nbsp; <b>hold S or wiggle mouse</b> sweep while it slides &nbsp;·&nbsp;
+  <b>1</b> draw <b>2</b> takeout <b>3</b> guard &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
