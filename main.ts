@@ -1,3 +1,12 @@
+// HAMMER & HOUSE — our entry for Make the best curling game (best-curling-game-20261228-2125).
+// Ember (the player) versus Frost (Skip Maren, the AI) over 4 ends, 8 stones a side per end,
+// hammer to the team that did not score. The game itself lives in game/ as plain static files:
+// config.js holds the sheet geometry, physics.js the friction/curl/sweeping model, ai.js
+// Maren's shot choice, render.js the top-down sheet and scoreboard, main.js the turn flow.
+// This file only hands the game in: it copies game/ and screenshots/ to the output directory
+// and writes dossier.json for the judge, refusing anything over the scorer's caps.
+// Screenshots are the game's own preset states: ?shot=start, ?shot=play, ?shot=end.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
